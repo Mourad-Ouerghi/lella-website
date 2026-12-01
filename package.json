@@ -1,0 +1,9 @@
+{
+  "name": "lella-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check products.js && node --check server.js && node --check launcher.js"
+  }
+}

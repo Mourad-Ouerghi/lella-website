@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f4f0" />
+    <meta name="description" content="LELLA MAKE-UP — une sélection de maquillage et de beauté à découvrir." />
+    <title>LELLA MAKE-UP — La beauté à votre façon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="products.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <div class="announcement">Une beauté à votre image. <span>Découvrez l’univers LELLA.</span></div>
+    <header class="site-header">
+      <button class="icon-button menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" id="menu-toggle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+      <nav class="nav-left" aria-label="Navigation principale">
+        <a href="#/shop">Boutique</a><a href="#/shop?category=Levres">Lèvres</a><a href="#/shop?category=Teint">Teint</a><a href="#/shop?category=Yeux">Yeux</a><a href="#/shop?category=Ongles">Ongles</a>
+      </nav>
+      <a class="brand" href="#/" aria-label="LELLA MAKE-UP — accueil"><img src="assets/lella-logo.png" alt="LELLA MAKE-UP" /></a>
+      <nav class="nav-right" aria-label="Compte et panier">
+        <a class="account-link" href="#/login">Mon compte</a>
+        <a class="cart-link" href="#/cart" aria-label="Voir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8ZM9 9V6a3 3 0 0 1 6 0v3"/></svg><span>Panier <b id="cart-count">0</b></span></a>
+      </nav>
+    </header>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile" hidden>
+      <a href="#/shop">Toute la boutique</a><a href="#/shop?category=Levres">Lèvres</a><a href="#/shop?category=Teint">Teint</a><a href="#/shop?category=Yeux">Yeux</a><a href="#/shop?category=Ongles">Ongles</a><a href="#/shop?category=Soin">Soin visage</a><a href="#/shop?category=Accessoires">Accessoires</a><a href="#/shop?category=Parfum">Parfum & corps</a><a href="#/login">Mon compte</a>
+    </nav>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer">
+      <div class="footer-top"><div><p class="eyebrow">L’univers LELLA</p><h2>La beauté vous<br /><em>ressemble.</em></h2></div><a class="pill-button light" href="#/shop">Explorer la boutique <span aria-hidden="true">↗</span></a></div>
+      <div class="footer-grid"><div><img class="footer-logo" src="assets/lella-logo.png" alt="LELLA MAKE-UP" /><p>Une sélection de maquillage et de beauté, pensée pour accompagner chaque expression de soi.</p></div><div><h3>Explorer</h3><a href="#/shop">Tous les produits</a><a href="#/shop?category=Levres">Lèvres</a><a href="#/shop?category=Teint">Teint</a><a href="#/shop?category=Yeux">Yeux</a><a href="#/shop?category=Ongles">Ongles</a><a href="#/shop?category=Soin">Soin visage</a><a href="#/shop?category=Accessoires">Accessoires</a></div><div><h3>Votre espace</h3><a href="#/login">Connexion</a><a href="#/signup">Créer un compte</a><a href="#/cart">Mon panier</a></div><div><h3>L’univers LELLA</h3><p>Des essentiels pour les lèvres, le teint, le regard et les ongles, à découvrir selon vos envies.</p></div></div>
+      <div class="footer-bottom"><span>© 2026 LELLA MAKE-UP</span><span>Créé avec soin en Tunisie</span></div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
